@@ -8,4 +8,4 @@
 * 🤝  Open to collaboration on projects of interest.
 * 🔍  Actively seeking 2027‑batch LLM algorithm offers with five prior large‑model‑related internships.
 * 📧  Papers：EMNLP、ACL、IAENG、EACL.
-https://vovyh.github.io/
+* https://vovyh.github.io/
